@@ -1,0 +1,39 @@
+CREATE DATABASE Rentacar;
+
+USE Rentacar;
+
+
+CREATE TABLE booking (
+    client_id INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    first_name VARCHAR(128),
+    last_name VARCHAR(128),
+    email VARCHAR(128),
+    vehicle VARCHAR(128),
+    from_date DATE,
+    to_date DATE,
+    INDEX(email)
+) ENGINE=InnoDB CHARSET=utf8;
+
+GRANT ALL ON rentacar.* TO 'petar'@'localhost' IDENTIFIED BY '1297';
+GRANT ALL ON rentacar.* TO 'petar'@'127.0.0.1' IDENTIFIED BY '1297';
+
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Emma', 'Walker', 'emma.walker@example.com', 'Audi TT', '2025-08-05', '2025-08-10');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Lucas', 'Hall', 'lucas.hall@example.com', 'Mercedes-Benz CLS', '2025-07-15', '2025-07-19');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Mia', 'Young', 'mia.young@example.com', 'Ford Mustang', '2025-06-28', '2025-07-04');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Benjamin', 'Allen', 'ben.allen@example.com', 'Range Rover Vogue', '2025-07-22', '2025-07-27');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Charlotte', 'Wright', 'charlotte.wright@example.com', 'Mercedes-Benz G-class', '2025-08-12', '2025-08-18');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Henry', 'King', 'henry.king@example.com', 'BMW X6', '2025-07-01', '2025-07-06');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Isabella', 'Scott', 'isabella.scott@example.com', 'Mercedes-Benz G-class', '2025-07-08', '2025-07-13');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Daniel', 'Green', 'daniel.green@example.com', 'Audi TT', '2025-06-21', '2025-06-27');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('Ava', 'Adams', 'ava.adams@example.com', 'Audi TT', '2025-08-03', '2025-08-07');
+INSERT INTO booking (first_name, last_name, email, vehicle, from_date, to_date) 
+VALUES ('James', 'Baker', 'james.baker@example.com', 'Mercedes-Benz G-class', '2025-07-25', '2025-07-30');

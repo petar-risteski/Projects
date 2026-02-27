@@ -1,0 +1,161 @@
+body{
+    margin: 0%  ;
+}
+header{
+    display: flex;
+    background: rgb(223, 6, 64)
+}
+#logo{
+    height: 20%;
+    width: 25%;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+#title{
+    margin-top: 2.5%;
+    margin-bottom: 2.5%;
+    color: white;
+    font-style: italic;
+}
+nav{
+    font-family: Arial Narrow, sans-serif;
+    margin-left: 20%;
+    margin-top: 2.7%;
+    display: flex;
+}
+#navH, #navV, #navC{
+    text-decoration: none;
+    color: white;
+    font-size: 28px;
+    margin-left: 25%;
+}
+#navH:hover, #navV:hover, #navC:hover{
+    color: black;
+}
+main{
+    background-image: url(media/background.jpg);
+    background-size: 100%;
+    font-family: sans-serif;
+    display: flex;
+}
+#welcome{
+    background: rgba(236, 236, 236, 0.838);
+    width: 45%;
+    font-size: 20px;
+    margin-left: 5%;
+    margin-top: 4%;
+    margin-bottom: 5%;
+    padding: 3%;
+}
+#rentnow{
+    border-radius: 20px;
+    padding: 2%;
+    margin-left: -1%;
+    text-decoration: none;
+    color: white;
+    background: rgb(223, 6, 64)
+}
+#rentnow:hover{
+    color: black;
+}
+#location{
+    border: none;
+    margin-top: 3.9%;
+    margin-left: auto;
+    margin-right: 5%;
+    height: 247px;
+    width: 450px;
+}
+footer{
+    background: rgb(20, 20, 20);
+    display: flex;
+    color: white;
+    font-family: sans-serif;
+}
+#contact{
+    margin-left: 15%;
+    margin-right: 20%;
+}
+#link{
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin-bottom: 35%;
+}
+#link:hover{
+    color: rgb(223, 6, 64);
+}
+#titles{
+    color: rgb(223, 6, 64);
+}
+#links{
+    margin-right: 20%;
+}
+#design{
+    margin-top: 18%;
+    font-size: small;
+}
+.fa {
+    margin-left: -4%;
+    margin-top: 3%;
+    padding: 5%;
+    font-size: 30px;
+    text-align: center;
+    text-decoration: none;
+}
+.fa-facebook, .fa-instagram, .fa-twitter{
+    color: rgb(223, 6, 64);
+    margin-right: 8%;
+}
+.fa-facebook:hover, .fa-instagram:hover, .fa-twitter:hover{
+    color: white;
+}
+#row{
+    display: flex;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 5%;
+}
+#car{
+    background: rgba(236, 236, 236, 0.838);
+    margin-left: 3%;
+    margin-right: 3%;
+    padding-left: 3.3%;
+    padding-right: 3.3%;
+    padding-top: 3.3%;
+    padding-bottom: 3%;
+    text-align: center;
+}
+#carphoto1{
+    width: 230px;
+    margin-right: 10%;
+}
+#carphoto2{
+    width: 230px;
+    margin-top: 5.5%;
+    margin-right: 10%;
+}
+#carphoto3{
+    width: 230px;
+    margin-right: 10%;
+    margin-bottom: 4%;
+}
+#mainvehicles{
+    display: block;
+    padding-top: 2%;
+    padding-bottom: 5%;
+}
+#rent{
+    border-radius: 17px;
+    padding-left: 6%;
+    padding-right: 6%;
+    padding-top: 3%;
+    padding-bottom: 3%;
+    margin-left: -1%;
+    text-decoration: none;
+    color: white;
+    background: rgb(223, 6, 64)
+}
+#rent:hover{
+    color: black;
+}

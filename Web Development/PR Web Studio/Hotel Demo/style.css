@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: #2f2f2f;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+    color: #fff;
+    min-height: 100vh;
+    font-size: 1.4rem;
+    font-weight: 700;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+        url("https://wmk-ci.xsoftstatic.com/Write/07273/Images/eratravel/Albanija/klajdi0.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+ 
+.call-btn {
+    color: #00f5d4;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* HERO TEXT */
+.hero-text {
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-text h2 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.neon {
+    background: #ffffff;
+    color: #000;
+}
+
+.dark {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+/* SECTIONS */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+/* ABOUT */
+.about {
+    background: #212121;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.item span {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* HOURS */
+.hours {
+    background: #212121;
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    max-width: 900px;
+    height: 280px;
+    border: none;
+    border-radius: 14px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}

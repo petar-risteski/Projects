@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 14px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.primary {
+    background: #fff;
+    color: #1e3a8a;
+}
+
+.outline {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+/* CARDS */
+.card {
+    background: #fff;
+    margin: 20px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+/* LIST */
+ul {
+    list-style: none;
+}
+
+ul li {
+    padding: 6px 0;
+}
+
+/* EXAMPLES */
+.examples {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.example {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #1e3a8a;
+    font-weight: 500;
+}
+
+.note {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #777;
+}
